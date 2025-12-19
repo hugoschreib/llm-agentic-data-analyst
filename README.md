@@ -22,3 +22,7 @@ the state of the agentic workflow.
 3. `docker compose up`
 
 4. Visit `localhost:3000/`
+
+## Demo
+
+https://youtu.be/UqtrCB_29cQ
