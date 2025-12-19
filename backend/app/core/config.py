@@ -9,7 +9,7 @@ class Settings(BaseSettings):
 
     GEMINI_API_KEY: str | None = None
     OPENROUTER_API_KEY: str | None = None
-    MISTRAL_API_KEY: str = "5lZgHuUvK8fyV43uqTsEA30Sk9zjmZO3"
+    MISTRAL_API_KEY: str = ""
 
     OLLAMA_MODEL: str = "mistral"
     OPENROUTER_MODEL: str = "openai/gpt-3.5-turbo"
