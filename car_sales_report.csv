@@ -1,0 +1,201 @@
+Date,CarBrand,Model,Price,Quantity,Salesperson,Region,TotalSale
+2025-05-26,Ford,Explorer,65672,3,George,North,197016
+2024-10-22,Toyota,Corolla,60399,4,Fiona,West,241596
+2024-03-25,Toyota,Corolla,49441,4,Fiona,West,197764
+2025-01-07,Ford,Fiesta,42097,1,Hannah,North,42097
+2025-05-22,Honda,HR-V,73101,1,Diana,East,73101
+2024-05-17,Honda,Civic,61512,5,Ethan,East,307560
+2024-07-16,Ford,Explorer,74561,5,Hannah,East,372805
+2025-03-04,Tesla,Model X,71903,1,Charlie,North,71903
+2025-03-30,Ford,Fiesta,79272,3,Ethan,South,237816
+2024-03-04,Ford,Mustang,24873,5,Hannah,East,124365
+2025-08-28,Hyundai,Elantra,57537,2,Diana,North,115074
+2025-03-06,Tesla,Model S,36007,5,Bob,South,180035
+2024-07-31,Tesla,Model 3,68393,3,Fiona,North,205179
+2025-04-22,BMW,3 Series,36289,1,Fiona,West,36289
+2024-08-25,Hyundai,Sonata,59949,2,Ethan,South,119898
+2024-10-17,Toyota,Corolla,64237,4,George,East,256948
+2024-02-22,Tesla,Model Y,35624,2,Alice,East,71248
+2024-06-29,BMW,X3,73423,4,Alice,South,293692
+2025-04-24,Ford,Fiesta,61561,3,Ethan,West,184683
+2024-10-08,BMW,X3,48735,3,Diana,West,146205
+2024-05-17,Tesla,Model 3,60752,5,Charlie,East,303760
+2025-08-17,Hyundai,Sonata,37965,4,Alice,South,151860
+2024-10-12,Ford,Focus,67804,4,Charlie,West,271216
+2025-06-07,BMW,3 Series,76756,4,Alice,West,307024
+2024-08-02,BMW,X5,38166,4,George,North,152664
+2024-12-03,BMW,3 Series,74476,2,Charlie,North,148952
+2025-03-05,Ford,Focus,64926,5,Bob,West,324630
+2025-04-15,BMW,5 Series,76293,3,Bob,North,228879
+2024-09-15,Honda,Accord,52841,1,Fiona,North,52841
+2024-06-24,Ford,Explorer,38356,5,Alice,North,191780
+2024-09-17,Honda,Civic,34693,1,Bob,East,34693
+2025-04-01,Honda,Accord,63675,5,Ethan,South,318375
+2024-08-25,BMW,X3,70739,4,Hannah,South,282956
+2024-04-10,Honda,Accord,31363,2,Hannah,South,62726
+2024-03-22,Ford,Fiesta,73388,5,Bob,West,366940
+2024-08-22,Toyota,RAV4,69458,2,Ethan,East,138916
+2024-08-10,Honda,CR-V,62253,3,Charlie,West,186759
+2025-06-10,Hyundai,Elantra,39757,5,Hannah,East,198785
+2025-05-27,Honda,Civic,41643,2,George,South,83286
+2025-06-29,Tesla,Model S,45411,5,Bob,West,227055
+2025-05-12,Tesla,Model S,33643,1,Alice,South,33643
+2025-09-04,Toyota,RAV4,26052,4,Diana,West,104208
+2024-04-15,Hyundai,Elantra,70492,5,Alice,West,352460
+2024-06-13,Honda,CR-V,48827,1,Alice,North,48827
+2024-07-20,Toyota,Corolla,59698,5,Charlie,West,298490
+2025-02-09,Toyota,Corolla,33189,3,Bob,West,99567
+2024-08-04,Ford,Mustang,78445,2,Bob,South,156890
+2024-05-06,Hyundai,Elantra,36547,1,George,South,36547
+2024-11-30,Ford,Focus,28589,3,Charlie,West,85767
+2024-11-23,Hyundai,Elantra,32365,4,George,North,129460
+2025-07-16,BMW,5 Series,53070,3,Hannah,North,159210
+2025-06-02,Hyundai,Tucson,68183,4,Bob,East,272732
+2024-09-11,Toyota,Yaris,70120,1,Diana,East,70120
+2024-01-09,Toyota,Camry,30036,1,George,East,30036
+2024-07-08,Hyundai,Santa Fe,23739,3,Diana,West,71217
+2024-09-16,Tesla,Model 3,52940,5,Bob,East,264700
+2024-09-07,Honda,Civic,78240,3,George,South,234720
+2024-04-10,Toyota,Camry,68686,3,Charlie,East,206058
+2025-05-24,BMW,5 Series,59776,2,Diana,South,119552
+2025-09-17,Toyota,RAV4,43219,1,Alice,West,43219
+2024-08-06,Honda,CR-V,70398,3,Ethan,North,211194
+2024-06-05,BMW,3 Series,24117,2,Hannah,South,48234
+2024-05-30,Hyundai,Tucson,39314,4,Alice,East,157256
+2024-08-09,BMW,3 Series,75096,5,Diana,South,375480
+2024-07-14,Tesla,Model Y,55003,2,Charlie,East,110006
+2024-11-06,Tesla,Model X,40479,2,Ethan,East,80958
+2024-06-03,Ford,Explorer,55125,4,Ethan,South,220500
+2024-04-18,Toyota,Corolla,74180,3,Fiona,West,222540
+2024-07-26,Toyota,Camry,67659,5,Fiona,West,338295
+2024-03-31,Ford,Focus,54859,4,Hannah,North,219436
+2024-12-04,Tesla,Model X,65228,1,Ethan,East,65228
+2025-06-12,Honda,CR-V,56678,2,George,West,113356
+2025-09-14,Hyundai,Sonata,43920,3,Diana,North,131760
+2024-12-17,BMW,5 Series,52459,2,Bob,West,104918
+2024-03-02,BMW,X5,41619,5,Alice,North,208095
+2024-09-01,Hyundai,Santa Fe,53314,2,Charlie,West,106628
+2024-04-03,Hyundai,Tucson,74979,4,Alice,East,299916
+2024-12-02,BMW,5 Series,43551,4,Ethan,South,174204
+2024-02-26,Honda,HR-V,25417,2,Diana,North,50834
+2024-11-23,Hyundai,Elantra,43496,4,Hannah,West,173984
+2024-12-25,BMW,X5,21556,5,Ethan,North,107780
+2024-01-28,Honda,Accord,31429,4,Fiona,East,125716
+2024-07-30,Honda,HR-V,77228,4,George,South,308912
+2024-04-02,Ford,Explorer,49831,4,George,North,199324
+2024-05-21,Honda,HR-V,63861,3,Fiona,West,191583
+2025-09-04,Tesla,Model S,59687,4,Alice,East,238748
+2025-01-27,Honda,HR-V,34927,2,Bob,South,69854
+2024-09-14,Ford,Fiesta,35349,3,Ethan,North,106047
+2025-10-03,Toyota,RAV4,24946,1,Alice,East,24946
+2024-02-19,BMW,X5,26575,5,Fiona,East,132875
+2024-12-15,Ford,Fiesta,58352,3,Ethan,South,175056
+2025-07-23,Ford,Explorer,65070,1,Diana,West,65070
+2024-08-15,Hyundai,Elantra,33423,5,Charlie,North,167115
+2025-03-31,Toyota,Yaris,54628,2,Alice,South,109256
+2024-11-08,BMW,X5,79490,3,Alice,West,238470
+2025-05-10,Ford,Mustang,21053,4,Fiona,South,84212
+2025-01-14,Tesla,Model X,29346,1,Hannah,East,29346
+2024-06-16,BMW,X5,78569,3,Hannah,South,235707
+2025-04-16,Tesla,Model Y,21410,4,Bob,South,85640
+2024-07-18,Tesla,Model Y,53874,5,Bob,North,269370
+2024-01-27,Honda,Accord,22510,2,Charlie,West,45020
+2025-04-18,Toyota,Yaris,68676,4,Bob,West,274704
+2024-05-22,Toyota,Corolla,52395,2,Charlie,West,104790
+2024-01-28,BMW,5 Series,48234,2,Bob,North,96468
+2024-12-29,Honda,Civic,64344,3,George,West,193032
+2025-09-05,Ford,Fiesta,79311,1,Diana,South,79311
+2024-06-14,Honda,HR-V,79752,5,Charlie,North,398760
+2024-05-16,BMW,X5,20342,5,Diana,West,101710
+2024-08-20,Hyundai,Elantra,29993,1,George,West,29993
+2025-07-05,Hyundai,Tucson,60890,5,Ethan,South,304450
+2024-10-19,Hyundai,Elantra,24244,3,Ethan,North,72732
+2024-10-11,Toyota,Yaris,35313,2,Hannah,West,70626
+2024-05-25,Tesla,Model Y,79536,3,George,West,238608
+2024-02-05,BMW,5 Series,49535,5,Charlie,West,247675
+2024-01-03,Ford,Focus,44122,5,Ethan,North,220610
+2025-02-12,Honda,Civic,40720,5,George,East,203600
+2025-01-16,Tesla,Model S,28710,4,George,West,114840
+2024-11-11,Hyundai,Elantra,64762,1,Alice,South,64762
+2025-01-24,Ford,Fiesta,73708,2,George,West,147416
+2024-12-07,BMW,X3,73482,3,Diana,West,220446
+2025-07-07,Hyundai,Tucson,61054,2,George,West,122108
+2024-12-09,Hyundai,Elantra,24806,4,Bob,North,99224
+2024-11-25,Tesla,Model S,44629,2,Diana,North,89258
+2024-05-30,Tesla,Model S,69803,4,Fiona,West,279212
+2024-02-16,Honda,CR-V,42413,3,Ethan,South,127239
+2024-11-01,Ford,Focus,53164,3,Charlie,West,159492
+2025-09-04,BMW,3 Series,58311,4,Ethan,South,233244
+2024-03-01,Honda,Civic,24336,5,George,South,121680
+2025-04-11,Toyota,Camry,41712,1,George,North,41712
+2024-08-11,Tesla,Model S,72273,1,Hannah,West,72273
+2024-03-22,Ford,Mustang,45753,1,Hannah,East,45753
+2024-01-23,Ford,Focus,71664,1,Ethan,East,71664
+2025-03-29,Tesla,Model Y,69338,4,Charlie,South,277352
+2024-12-16,Ford,Mustang,39525,5,Bob,South,197625
+2025-04-29,Toyota,Camry,61166,5,Charlie,West,305830
+2024-08-25,BMW,X5,61008,1,Alice,North,61008
+2024-12-29,Toyota,Yaris,79469,2,George,North,158938
+2024-12-19,Tesla,Model X,47707,3,Charlie,South,143121
+2025-05-25,Honda,Accord,50146,3,Charlie,South,150438
+2025-07-22,BMW,X5,57449,4,Diana,South,229796
+2024-04-16,Honda,HR-V,20429,4,Alice,North,81716
+2025-04-27,BMW,3 Series,52573,1,George,West,52573
+2025-05-18,Hyundai,Sonata,53191,4,Alice,North,212764
+2024-10-31,Toyota,Camry,74455,1,Hannah,West,74455
+2025-06-11,Toyota,Yaris,31988,3,Alice,South,95964
+2024-11-12,Honda,Accord,71597,3,Diana,South,214791
+2025-06-29,Tesla,Model 3,75075,5,Alice,North,375375
+2024-06-26,Toyota,RAV4,56994,4,Hannah,South,227976
+2025-06-22,Honda,Civic,75801,4,Bob,South,303204
+2025-08-10,BMW,X5,55373,5,Diana,South,276865
+2024-04-13,Honda,Civic,45697,2,Bob,North,91394
+2024-04-18,Hyundai,Tucson,27364,5,Diana,North,136820
+2025-04-27,Tesla,Model 3,20089,2,Charlie,East,40178
+2025-07-23,Honda,HR-V,72579,1,Diana,West,72579
+2024-07-07,Toyota,Corolla,38855,1,Bob,North,38855
+2025-08-14,BMW,3 Series,40833,2,George,East,81666
+2024-05-08,BMW,X3,36360,4,Ethan,North,145440
+2024-07-21,BMW,X3,56167,4,Diana,West,224668
+2024-11-12,Honda,CR-V,51212,2,Hannah,South,102424
+2024-10-16,BMW,X3,61382,1,Diana,North,61382
+2025-08-15,Toyota,Yaris,60104,5,Fiona,North,300520
+2025-09-17,BMW,X5,49133,4,Ethan,North,196532
+2025-05-30,Toyota,Camry,20245,3,Diana,North,60735
+2025-03-25,Hyundai,Santa Fe,78756,2,Ethan,East,157512
+2025-06-13,Ford,Focus,55479,3,Hannah,East,166437
+2025-01-02,Hyundai,Santa Fe,55199,1,George,West,55199
+2025-04-15,Ford,Focus,33891,4,Charlie,North,135564
+2024-01-17,Ford,Fiesta,78790,3,Bob,North,236370
+2024-05-29,Honda,CR-V,46533,2,Hannah,North,93066
+2024-08-19,Honda,Civic,29324,4,Bob,North,117296
+2025-06-20,Toyota,Camry,75615,4,Hannah,East,302460
+2025-07-31,Honda,Accord,27380,5,Alice,West,136900
+2024-10-03,Ford,Focus,43201,2,Alice,East,86402
+2025-08-01,BMW,X3,34968,5,Charlie,South,174840
+2024-10-04,Hyundai,Tucson,20796,2,Ethan,South,41592
+2025-02-10,Hyundai,Santa Fe,31296,1,Charlie,West,31296
+2024-08-14,BMW,X5,73501,3,Fiona,South,220503
+2025-09-12,Tesla,Model Y,49968,4,Ethan,East,199872
+2025-04-12,Hyundai,Tucson,33328,1,Diana,North,33328
+2024-07-20,Hyundai,Santa Fe,30004,4,Charlie,West,120016
+2024-02-21,BMW,3 Series,35230,3,Fiona,East,105690
+2024-09-16,Honda,Accord,54095,2,Hannah,West,108190
+2024-10-20,Honda,Civic,79378,4,Hannah,West,317512
+2024-03-28,Tesla,Model X,59688,5,Hannah,North,298440
+2024-04-10,Ford,Fiesta,50617,2,George,East,101234
+2024-12-16,BMW,3 Series,41620,1,Bob,West,41620
+2024-05-15,Tesla,Model S,75395,1,Fiona,West,75395
+2024-01-17,Honda,CR-V,49041,2,Charlie,North,98082
+2025-09-25,Toyota,Camry,33931,3,Diana,West,101793
+2025-02-22,Ford,Explorer,28124,5,Charlie,West,140620
+2024-05-28,BMW,X3,49270,2,Alice,North,98540
+2024-08-10,Toyota,Corolla,54932,4,George,North,219728
+2024-06-08,BMW,3 Series,47112,5,Diana,East,235560
+2024-07-16,Tesla,Model S,37298,1,Hannah,South,37298
+2024-12-28,Toyota,Camry,50796,4,Diana,West,203184
+2024-02-06,Hyundai,Tucson,62187,1,Bob,South,62187
+2024-04-26,BMW,X3,23578,4,Hannah,North,94312
+2024-01-28,BMW,X5,45303,3,Fiona,North,135909
+2024-08-19,BMW,X3,46477,2,Bob,North,92954
+2025-07-19,Toyota,RAV4,58806,3,Bob,East,176418
