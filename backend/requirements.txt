@@ -1,0 +1,15 @@
+fastapi
+uvicorn
+python-dotenv
+pydantic
+pydantic-settings
+pandas
+matplotlib
+seaborn
+langchain
+langgraph
+langchain-google-genai
+langchain-openai
+langchain-ollama
+httpx
+python-multipart
