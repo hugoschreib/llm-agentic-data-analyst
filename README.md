@@ -7,11 +7,11 @@ We chose to create agents for data analysis/visualization.
 
 ## Architecture & Technical stack
 
-We have a backend in python handling all the agentic logic (using langchain and langgraph). Inside we have multiple agents,
+- We have a backend in python handling all the agentic logic (using langchain and langgraph). Inside we have multiple agents,
 especially: Planner/Executor and Critic
-We have a frontend in Next.js (prod-ready) that communicates with the backend using websocket to have real-time notifications about
+- We have a frontend in Next.js (prod-ready) that communicates with the backend using websocket to have real-time notifications about
 the state of the agentic workflow.
-Finally, everything is dockerized so running `docker compose up --build` is sufficient to run the project.
+- Finally, everything is dockerized so running `docker compose up --build` is sufficient to run the project.
 
 ## How to run ?
 
